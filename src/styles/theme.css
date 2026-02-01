@@ -1,0 +1,66 @@
+:root {
+  /* Telegram theme variables (injected automatically by main.tsx mock or Telegram SDK) */
+  /* Dark theme as default - matches mock environment and most users */
+  --tg-theme-bg-color: #17212b;
+  --tg-theme-text-color: #f5f5f5;
+  --tg-theme-hint-color: #708499;
+  --tg-theme-link-color: #6ab3f3;
+  --tg-theme-button-color: #5288c1;
+  --tg-theme-button-text-color: #ffffff;
+  --tg-theme-secondary-bg-color: #232e3c;
+  --tg-theme-header-bg-color: #17212b;
+  --tg-theme-accent-text-color: #6ab2f2;
+  --tg-theme-section-bg-color: #17212b;
+  --tg-theme-section-header-text-color: #6ab2f2;
+  --tg-theme-subtitle-text-color: #708499;
+  --tg-theme-destructive-text-color: #ec3942;
+
+  /* Custom design tokens */
+  --border-radius-xs: 4px;
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 16px;
+  --border-radius-xl: 24px;
+  --border-radius-full: 9999px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+
+  --transition-fast: 150ms ease-out;
+  --transition-normal: 250ms ease-out;
+  --transition-slow: 350ms ease-out;
+
+  /* Safe areas */
+  --safe-area-top: var(--tg-content-safe-area-inset-top, 0px);
+  --safe-area-bottom: var(--tg-content-safe-area-inset-bottom, 0px);
+  --safe-area-left: var(--tg-content-safe-area-inset-left, 0px);
+  --safe-area-right: var(--tg-content-safe-area-inset-right, 0px);
+
+  /* Viewport */
+  --viewport-height: var(--tg-viewport-stable-height, 100vh);
+  --viewport-width: 100vw;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+/*
+  Note: Theme colors are controlled by:
+  1. Mock environment (main.tsx) for browser development
+  2. Telegram SDK for production (via telegram-web-app.js)
+  No media query needed - Telegram handles theme switching.
+*/
